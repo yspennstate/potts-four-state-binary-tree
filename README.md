@@ -1,5 +1,7 @@
 # The Kesten–Stigum bound is tight for the four-state Potts model on the binary tree
 
+Zenodo: [doi:10.5281/zenodo.24069888](https://doi.org/10.5281/zenodo.24069888) (all versions).
+
 Yitzchak Shmalo
 
 This repository contains the paper and the programs behind its computer-assisted steps.
